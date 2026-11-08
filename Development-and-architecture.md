@@ -1,5 +1,3 @@
-# Development and architecture
-
 ## Runtime path
 
 On the handheld, mux_launch.sh starts service/voiddesk_service.py and then the configured frontend:
