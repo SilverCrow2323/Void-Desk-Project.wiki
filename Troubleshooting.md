@@ -1,3 +1,5 @@
+# QWASAR Desk — Troubleshooting
+
 ## Black screen or immediate exit
 
 1. Confirm the .muxapp was installed through Applications → Archive Manager from SD1 ARCHIVE/.
